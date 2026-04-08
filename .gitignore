@@ -1,0 +1,43 @@
+# Rails
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+/storage/*
+!/storage/.keep
+
+# Database
+/db/*.sqlite3
+/db/*.sqlite3-journal
+/db/*.sqlite3-shm
+/db/*.sqlite3-wal
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Ruby / Bundler
+/.bundle
+/vendor/bundle
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sidekiq
+dump.rdb
+
+# Credentials
+/config/master.key
+/config/credentials/*.key
+
+# Kamal
+.kamal/
