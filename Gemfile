@@ -26,7 +26,7 @@ gem "thruster", require: false
 # gem "rack-cors"
 
 # Background job processing
-gem "sidekiq", "~> 7.0"
+gem "sidekiq", "~> 8.1"
 gem "redis", "~> 5.0"
 
 # Rate limiting / throttling
